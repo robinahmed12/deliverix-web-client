@@ -9,21 +9,21 @@
  */
 export function AuthShell({ children }: { children: React.ReactNode }) {
   return (
-    <div className="grid min-h-screen lg:grid-cols-2">
+    <div className="grid min-h-screen bg-secondary text-foreground lg:grid-cols-2">
       {/* Hero / brand panel (desktop only) */}
       <div className="relative hidden flex-col overflow-hidden bg-primary p-12 text-primary-foreground lg:flex xl:p-16">
-        {/* Decorative glow */}
+        {/* Subtle mint / midnight depth */}
         <div
           aria-hidden
           className="pointer-events-none absolute inset-0"
           style={{
             background:
-              "radial-gradient(ellipse at 80% 15%, rgb(255 255 255 / 16%), transparent 55%), radial-gradient(ellipse at 20% 95%, rgb(0 0 0 / 22%), transparent 60%)",
+              "radial-gradient(ellipse at 82% 12%, rgb(207 234 224 / 14%), transparent 55%), radial-gradient(ellipse at 18% 96%, rgb(19 27 43 / 45%), transparent 60%)",
           }}
         />
 
         <div className="relative z-10 flex items-center gap-3">
-          <span className="flex size-10 items-center justify-center rounded-xl bg-background/15 text-xl font-black backdrop-blur-sm">
+          <span className="flex size-10 items-center justify-center rounded-xl bg-[#CFEAE0] text-xl font-black text-[#131B2B]">
             D
           </span>
           <span className="text-lg font-semibold tracking-tight">
@@ -58,7 +58,7 @@ export function AuthShell({ children }: { children: React.ReactNode }) {
               <li key={item.title} className="flex gap-4">
                 <span
                   aria-hidden
-                  className="mt-1.5 size-2 shrink-0 rounded-full bg-primary-foreground/80"
+                  className="mt-1.5 size-2 shrink-0 rounded-full bg-[#CFEAE0]"
                 />
                 <div>
                   <p className="font-medium">{item.title}</p>

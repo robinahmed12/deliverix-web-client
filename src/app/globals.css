@@ -49,75 +49,79 @@
   --radius-4xl: calc(var(--radius) * 2.6);
 }
 
+/* Deliverix brand system — Teal & Midnight
+ * Mint Mist #CFEAE0 · Ocean Blue #5B91A3 · Slate Navy #2F4A63
+ * Midnight #131B2B · White #FFFFFF
+ */
 :root {
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.148 0.004 228.8);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.148 0.004 228.8);
-  --primary: oklch(0.553 0.195 38.402);
-  --primary-foreground: oklch(0.98 0.016 73.684);
-  --secondary: oklch(0.967 0.001 286.375);
-  --secondary-foreground: oklch(0.21 0.006 285.885);
-  --muted: oklch(0.963 0.002 197.1);
-  --muted-foreground: oklch(0.56 0.021 213.5);
-  --accent: oklch(0.963 0.002 197.1);
-  --accent-foreground: oklch(0.218 0.008 223.9);
+  --background: #ffffff;
+  --foreground: #131b2b;
+  --card: #ffffff;
+  --card-foreground: #131b2b;
+  --popover: #ffffff;
+  --popover-foreground: #131b2b;
+  --primary: #2f4a63;
+  --primary-foreground: #ffffff;
+  --secondary: #cfeae0;
+  --secondary-foreground: #131b2b;
+  --muted: #cfeae0;
+  --muted-foreground: #2f4a63;
+  --accent: #cfeae0;
+  --accent-foreground: #131b2b;
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.985 0 0);
-  --border: oklch(0.925 0.005 214.3);
-  --input: oklch(0.925 0.005 214.3);
-  --ring: oklch(0.723 0.014 214.4);
+  --border: #cfeae0;
+  --input: color-mix(in oklab, #5b91a3 55%, #ffffff);
+  --ring: #5b91a3;
   --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.148 0.004 228.8);
-  --chart-1: oklch(0.865 0.127 207.078);
-  --chart-2: oklch(0.715 0.143 215.221);
-  --chart-3: oklch(0.609 0.126 221.723);
-  --chart-4: oklch(0.52 0.105 223.128);
-  --chart-5: oklch(0.45 0.085 224.283);
-  --sidebar: oklch(0.987 0.002 197.1);
-  --sidebar-foreground: oklch(0.148 0.004 228.8);
-  --sidebar-primary: oklch(0.646 0.222 41.116);
-  --sidebar-primary-foreground: oklch(0.98 0.016 73.684);
-  --sidebar-accent: oklch(0.963 0.002 197.1);
-  --sidebar-accent-foreground: oklch(0.218 0.008 223.9);
-  --sidebar-border: oklch(0.925 0.005 214.3);
-  --sidebar-ring: oklch(0.723 0.014 214.4);
+  --chart-1: #5b91a3;
+  --chart-2: #2f4a63;
+  --chart-3: #131b2b;
+  --chart-4: #cfeae0;
+  --chart-5: color-mix(in oklab, #5b91a3 55%, #ffffff);
+  --sidebar: #ffffff;
+  --sidebar-foreground: #131b2b;
+  --sidebar-primary: #2f4a63;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #cfeae0;
+  --sidebar-accent-foreground: #131b2b;
+  --sidebar-border: #cfeae0;
+  --sidebar-ring: #5b91a3;
 }
 
 .dark {
-  --background: oklch(0.148 0.004 228.8);
-  --foreground: oklch(0.987 0.002 197.1);
-  --card: oklch(0.218 0.008 223.9);
-  --card-foreground: oklch(0.987 0.002 197.1);
-  --popover: oklch(0.218 0.008 223.9);
-  --popover-foreground: oklch(0.987 0.002 197.1);
-  --primary: oklch(0.47 0.157 37.304);
-  --primary-foreground: oklch(0.98 0.016 73.684);
-  --secondary: oklch(0.274 0.006 286.033);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.275 0.011 216.9);
-  --muted-foreground: oklch(0.723 0.014 214.4);
-  --accent: oklch(0.275 0.011 216.9);
-  --accent-foreground: oklch(0.987 0.002 197.1);
+  --background: #131b2b;
+  --foreground: #ffffff;
+  --card: color-mix(in oklab, #2f4a63 28%, #131b2b);
+  --card-foreground: #ffffff;
+  --popover: color-mix(in oklab, #2f4a63 28%, #131b2b);
+  --popover-foreground: #ffffff;
+  --primary: #cfeae0;
+  --primary-foreground: #131b2b;
+  --secondary: #2f4a63;
+  --secondary-foreground: #ffffff;
+  --muted: #2f4a63;
+  --muted-foreground: #cfeae0;
+  --accent: #2f4a63;
+  --accent-foreground: #ffffff;
   --destructive: oklch(0.704 0.191 22.216);
   --destructive-foreground: oklch(0.985 0 0);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.56 0.021 213.5);
-  --chart-1: oklch(0.865 0.127 207.078);
-  --chart-2: oklch(0.715 0.143 215.221);
-  --chart-3: oklch(0.609 0.126 221.723);
-  --chart-4: oklch(0.52 0.105 223.128);
-  --chart-5: oklch(0.45 0.085 224.283);
-  --sidebar: oklch(0.218 0.008 223.9);
-  --sidebar-foreground: oklch(0.987 0.002 197.1);
-  --sidebar-primary: oklch(0.705 0.213 47.604);
-  --sidebar-primary-foreground: oklch(0.98 0.016 73.684);
-  --sidebar-accent: oklch(0.275 0.011 216.9);
-  --sidebar-accent-foreground: oklch(0.987 0.002 197.1);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.56 0.021 213.5);
+  --border: color-mix(in oklab, #5b91a3 35%, transparent);
+  --input: color-mix(in oklab, #5b91a3 45%, transparent);
+  --ring: #5b91a3;
+  --chart-1: #cfeae0;
+  --chart-2: #5b91a3;
+  --chart-3: #ffffff;
+  --chart-4: #2f4a63;
+  --chart-5: color-mix(in oklab, #5b91a3 55%, #131b2b);
+  --sidebar: #131b2b;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #cfeae0;
+  --sidebar-primary-foreground: #131b2b;
+  --sidebar-accent: #2f4a63;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: color-mix(in oklab, #5b91a3 30%, transparent);
+  --sidebar-ring: #5b91a3;
 }
 
 body {
@@ -133,5 +137,90 @@ body {
   }
   html {
     @apply font-sans;
+  }
+}
+
+/* Core features — purposeful, minimal motion */
+@keyframes deliverix-route {
+  to {
+    stroke-dashoffset: -30;
+  }
+}
+
+@keyframes deliverix-ping {
+  0% {
+    transform: scale(1);
+    opacity: 0.5;
+  }
+  75%,
+  100% {
+    transform: scale(2.4);
+    opacity: 0;
+  }
+}
+
+@keyframes deliverix-offer {
+  from {
+    width: 24%;
+  }
+  to {
+    width: 68%;
+  }
+}
+
+@keyframes deliverix-sign {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes deliverix-dot {
+  0%,
+  60%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.35;
+  }
+  30% {
+    transform: translateY(-2px);
+    opacity: 1;
+  }
+}
+
+.deliverix-route {
+  animation: deliverix-route 2.4s linear infinite;
+}
+
+.deliverix-ping {
+  animation: deliverix-ping 2.8s cubic-bezier(0, 0, 0.2, 1) infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.deliverix-offer {
+  animation: deliverix-offer 5s ease-in-out infinite alternate;
+}
+
+.deliverix-sign {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: deliverix-sign 2.2s ease-out 0.4s forwards;
+}
+
+.deliverix-dot {
+  animation: deliverix-dot 1.3s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .deliverix-route,
+  .deliverix-ping,
+  .deliverix-offer,
+  .deliverix-dot {
+    animation: none;
+  }
+
+  .deliverix-sign {
+    animation: none;
+    stroke-dashoffset: 0;
   }
 }
