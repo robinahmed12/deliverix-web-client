@@ -16,9 +16,7 @@ export default async function LoginPage({
   searchParams: Promise<Record<string, string | string[] | undefined>>;
 }) {
   const { next } = await searchParams;
-  const demoEnabled =
-    process.env.NODE_ENV === "development" ||
-    process.env.DELIVERIX_DEMO_MODE === "true";
+  const demoEnabled = true;
 
   return (
     <main className={`${inter.className} grid min-h-svh bg-white text-[#0F393B] lg:grid-cols-2`}>
