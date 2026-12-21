@@ -1,76 +1,58 @@
 "use client";
 
-import * as React from "react";
 import { useState } from "react";
-import { DEMO_ACCOUNTS, type DemoAccount } from "./demo-accounts";
+import type { DemoAccount } from "./demo-accounts";
 import { Button } from "@/components/ui/button";
-import { Badge } from "@/components/ui/badge";
-import { ChevronDown, ChevronUp, KeyRound } from "lucide-react";
+import { ChevronDown } from "lucide-react";
 
 interface DemoAccountsPickerProps {
+  accounts: readonly DemoAccount[];
   onSelect: (account: DemoAccount) => void;
   disabled?: boolean;
 }
 
 export function DemoAccountsPicker({
+  accounts,
   onSelect,
   disabled,
 }: DemoAccountsPickerProps) {
   const [open, setOpen] = useState(false);
 
   return (
-    <div className="space-y-2">
+    <div>
       <Button
         type="button"
         variant="outline"
-        className="w-full"
+        className="h-11 w-full justify-between rounded-md border-[#0D6366]/30 bg-white px-3.5 font-semibold text-[#0D6366] shadow-none hover:border-[#0D6366] hover:bg-[#26CFBB]/10 hover:text-[#0F393B] focus-visible:border-[#0D6366] focus-visible:ring-[#26CFBB] dark:border-[#0D6366]/30 dark:bg-white dark:hover:bg-[#26CFBB]/10"
         disabled={disabled}
         onClick={() => setOpen((current) => !current)}
         aria-expanded={open}
         aria-controls="demo-account-list"
       >
-        <KeyRound className="mr-2 h-4 w-4" aria-hidden="true" />
         Use a demo account
-        {open ? (
-          <ChevronUp className="ml-2 h-4 w-4" aria-hidden="true" />
-        ) : (
-          <ChevronDown className="ml-2 h-4 w-4" aria-hidden="true" />
-        )}
+        <ChevronDown className="size-4 motion-safe:transition-transform group-aria-expanded/button:rotate-180" aria-hidden="true" />
       </Button>
 
-      {open && (
-        <div
-          id="demo-account-list"
-          className="space-y-2 rounded-lg border p-3"
-        >
-          <p className="text-xs text-muted-foreground">
-            Click a credential to fill in the login form.
-          </p>
-          {DEMO_ACCOUNTS.map((account) => (
-            <button
-              key={account.email}
-              type="button"
-              onClick={() => onSelect(account)}
-              className="flex w-full flex-col gap-1 rounded-lg border p-3 text-left transition-colors hover:bg-muted/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-              disabled={disabled}
-            >
-              <span className="flex items-center gap-2">
-                <Badge variant="secondary">{account.role}</Badge>
-              </span>
-              <span className="mt-1 space-y-0.5 text-sm">
-                <span className="block">
-                  <span className="text-muted-foreground">Email:</span>{" "}
-                  <code className="font-medium">{account.email}</code>
-                </span>
-                <span className="block">
-                  <span className="text-muted-foreground">Password:</span>{" "}
-                  <code className="font-medium">{account.password}</code>
-                </span>
-              </span>
-            </button>
+      <div id="demo-account-list" hidden={!open} className="mt-3">
+        <p className="px-3.5 py-2 text-sm text-[#0D6366]">
+          Choose an account to fill in the email and password.
+        </p>
+        <ul className="divide-y divide-[#0D6366]/15" role="list">
+          {accounts.map((account) => (
+            <li key={account.email}>
+              <button
+                type="button"
+                onClick={() => onSelect(account)}
+                className="flex w-full cursor-pointer flex-col gap-1 rounded-sm px-3.5 py-3 text-left transition-colors hover:bg-[#26CFBB]/10 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-[#0D6366] disabled:cursor-default disabled:opacity-60"
+                disabled={disabled}
+              >
+                <span className="text-sm font-semibold">{account.role}</span>
+                <span className="text-sm break-all text-[#0D6366]">{account.email}</span>
+              </button>
+            </li>
           ))}
-        </div>
-      )}
+        </ul>
+      </div>
     </div>
   );
 }

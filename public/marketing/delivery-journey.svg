@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 475" width="640" height="475">
+  <title>The delivery journey</title>
+  <desc>A route winds from the order desk to dispatch, then from a loading van to a customer's door.</desc>
+  <style>
+    .ink { fill: #0F393B }
+    .teal { fill: #0D6366 }
+    .mint { fill: #26CFBB }
+    .grey { fill: #B4C7CA }
+    .paper { fill: #FFFFFF }
+    .line { fill: none; stroke: #0F393B }
+    .mint-line { fill: none; stroke: #26CFBB }
+    .grey-line { fill: none; stroke: #B4C7CA }
+  </style>
+
+  <!-- The same route runs under the desks, around the loading bay and back to the doorstep. -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path class="grey-line" stroke-width="1.5" d="M34 193h248m59 0h245M30 418h276m37 0h240"/>
+    <path class="mint-line" stroke-width="3" d="M148 193v27h422c19 0 34 15 34 34v153c0 19-15 34-34 34H169v-23M462 193v27m13 198v23"/>
+    <path class="teal" d="m304 213 10 7-10 7zm294 78 6 10 6-10zM303 434l-10 7 10 7z"/>
+    <g class="paper" stroke="#0D6366" stroke-width="2.5">
+      <circle cx="148" cy="220" r="6"/>
+      <circle cx="462" cy="220" r="6"/>
+      <circle cx="475" cy="441" r="6"/>
+    </g>
+    <circle class="mint" cx="169" cy="441" r="8"/>
+    <path class="line" stroke-width="1.6" d="m166 441 2 2 4-4"/>
+  </g>
+
+  <!-- Order creation. A merchant types at a packing bench beside the parcel. -->
+  <g stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+    <path class="grey" opacity=".32" d="M44 192V86a38 38 0 0 1 38-38h79a38 38 0 0 1 38 38v106z"/>
+    <path class="paper" d="M53 116h23V78H53z"/>
+    <path class="grey-line" d="M64 78v38m-11-19h23"/>
+    <path class="ink" d="M88 154h40l-5 35h-15l-3-22-7 22H83z"/>
+    <path class="line" stroke-width="4" d="M83 190h17m8 0h17"/>
+    <path class="teal" d="M94 108c9-8 24-8 32 1 9 10 10 32 9 52H83c1-23 3-44 11-53z"/>
+    <path class="grey" d="M104 94h14v13c-2 6-12 7-16 1z"/>
+    <path class="grey" d="M96 73c6-11 30-10 32 3l-1 12c-1 11-8 17-16 17-10 0-16-8-17-17z"/>
+    <path class="ink" d="M93 92c-10-4-9-21-1-27 3-8 14-10 21-7 10-3 20 3 18 14-1 5-5 8-10 8l-5-7c-3 8-10 11-18 11l1 9z"/>
+    <path class="line" d="M121 87h1m-7 9q3 1 5-1"/>
+    <path class="mint" d="M117 115c4-4 9-3 12 1l14 17 25 2-1 9-32 1-19-18c-4-4-3-8 1-12z"/>
+    <path class="grey" d="m160 134 14 1c6 0 8 3 10 7h-24z"/>
+    <path class="ink" d="M158 143h41v4h-45z"/>
+    <rect class="ink" x="177" y="104" width="48" height="34" rx="3"/>
+    <rect class="paper" x="181" y="108" width="40" height="25" rx="1"/>
+    <rect class="mint" x="185" y="112" width="10" height="11" rx="1"/>
+    <path class="grey-line" d="M200 114h15m-15 6h12m-27 7h28"/>
+    <path class="line" d="M202 138v8m-9 0h18"/>
+    <path class="grey" d="M233 122h28v23h-28z"/>
+    <path class="teal" d="M244 122h7v10h-7z"/>
+    <path class="ink" d="M136 146h133v6H136zm8 6h4v41h-4zm112 0h4v41h-4z"/>
+    <path class="grey-line" d="M150 178h105"/>
+  </g>
+
+  <!-- Dispatch. A headset and a live route map establish the coordination step. -->
+  <g stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+    <path class="grey" opacity=".32" d="M364 192v-89a45 45 0 0 1 45-45h114a45 45 0 0 1 45 45v89z"/>
+    <path class="grey-line" d="M372 180h189"/>
+    <rect class="ink" x="458" y="59" width="105" height="73" rx="5"/>
+    <rect class="paper" x="462" y="63" width="97" height="61" rx="2"/>
+    <path class="grey" opacity=".54" d="m468 73 21-5 14 8 19-7 31 10v39h-85z"/>
+    <path fill="none" stroke="#FFFFFF" stroke-width="3" d="m473 80 37 13 42-13m-72 38 20-21-6-25m23 45 8-17 22 11"/>
+    <path fill="none" stroke="#0D6366" stroke-width="2.5" d="m481 105 18-12 14 5 24-17"/>
+    <circle class="mint" cx="481" cy="105" r="4"/>
+    <circle class="teal" cx="537" cy="81" r="4"/>
+    <path class="ink" d="M505 132h12v12h-12zm-13 11h39v4h-39z"/>
+    <path class="ink" d="M395 153h31l-3 38h-13l-2-23-5 23h-13z"/>
+    <path class="line" stroke-width="4" d="M391 191h14m6 0h15"/>
+    <path class="mint" d="M390 153c0-24 6-40 21-46 11-4 23 3 25 14l1 30c-11 8-32 10-47 2z"/>
+    <path class="grey" d="M413 98h12l2 13c-2 5-11 5-15 1z"/>
+    <path class="grey" d="M406 76c4-11 26-13 31 0l1 10c0 11-6 18-15 18s-17-8-18-18z"/>
+    <path class="ink" d="M404 91c-6-5-6-14-2-19 5-8 18-12 29-8 8 3 10 7 7 12-6 3-13 2-20-1-1 7-5 11-12 12l1 5z"/>
+    <path class="line" d="M406 83c0-13 10-17 18-17m-15 25c4 7 8 7 13 7m10-13h1"/>
+    <rect class="teal" x="404" y="82" width="8" height="13" rx="4"/>
+    <path class="teal" d="M423 118c4-3 8-2 12 2l15 15 22 3-1 8-29-1-19-16c-4-3-4-8 0-11z"/>
+    <path class="grey" d="m469 137 12 1c5 0 8 4 8 7h-21z"/>
+    <path class="ink" d="M445 147h114v5H445zm7 5h4v41h-4zm97 0h4v41h-4z"/>
+  </g>
+
+  <!-- Pickup. The driver takes the taped parcel from the open cargo bay. -->
+  <g stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+    <path class="grey" opacity=".32" d="M366 417v-92a39 39 0 0 1 39-39h128a39 39 0 0 1 39 39v92z"/>
+    <path class="grey-line" d="M493 294v-20h64v51m-56-42h49m-49 9h49m-49 9h49"/>
+    <path class="teal" d="M363 388v-21c0-7 4-13 10-17l14-9 16-25c4-6 9-9 17-9h82c10 0 16 6 16 16v65z"/>
+    <path class="mint" d="M365 367c0-6 3-10 9-15l15-9 16-25c3-5 9-8 15-8h12v67h-67z"/>
+    <path class="paper" d="M393 342l16-23h18v23z"/>
+    <path class="line" d="M418 352h7m-60 20h10"/>
+    <path class="ink" d="M446 318h60v60h-60z"/>
+    <path class="grey" d="M450 346h24v31h-24z"/>
+    <path class="mint" d="M458 346h7v10h-7z"/>
+    <path class="grey" d="M477 357h25v20h-25z"/>
+    <path class="mint" d="M486 357h7v8h-7z"/>
+    <path class="teal" d="m505 319 19-9 1 63-20 6z"/>
+    <path class="line" d="m518 344 4-2"/>
+    <path class="ink" d="M359 383h165v9H359z"/>
+    <circle class="ink" cx="393" cy="391" r="15"/>
+    <circle class="grey" cx="393" cy="391" r="7"/>
+    <circle class="ink" cx="490" cy="391" r="15"/>
+    <circle class="grey" cx="490" cy="391" r="7"/>
+    <path class="ink" d="M534 375h29l-3 38h-11l-2-24-5 24h-11z"/>
+    <path class="line" stroke-width="4" d="M530 416h13m6 0h14"/>
+    <path class="teal" d="M528 378c0-15 0-34 8-43 6-7 17-8 24-2 8 7 12 25 10 45z"/>
+    <path class="grey" d="M539 320h12l2 13c-2 4-8 5-13 2z"/>
+    <path class="grey" d="M534 302c7-7 21-4 24 4l-1 10c-2 8-7 12-14 11-8-1-13-9-13-15z"/>
+    <path class="ink" d="M537 306h-14c1-3 4-5 8-5 2-10 14-13 21-8 5 3 7 8 6 14z"/>
+    <path class="line" d="M535 313h1m0 7h3"/>
+    <path class="grey" d="M505 345h25v22h-25z"/>
+    <path class="mint" d="M514 345h7v10h-7z"/>
+    <path class="mint" d="M548 338c4 3 3 8 1 11l-12 15-17 2-2-7 13-5 8-14c2-4 6-4 9-2z"/>
+    <path class="grey" d="m520 357-7 1c-3 0-4 3-4 6l12 1z"/>
+  </g>
+
+  <!-- Drop-off. Two people meet at the door with the parcel between their hands. -->
+  <g stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+    <path class="grey" opacity=".32" d="M44 417v-76l65-51 64 51v76z"/>
+    <path class="line" d="m36 346 73-58 72 58"/>
+    <path class="paper" d="M70 417v-67a9 9 0 0 1 9-9h27v76z"/>
+    <path class="grey-line" d="M106 340H79a9 9 0 0 0-9 9v68m0-50h36m-18-26v26"/>
+    <path class="grey" d="M115 417v-57h36v57z"/>
+    <path class="line" d="M143 382v6"/>
+    <path class="grey" d="M60 413h102v5H60z"/>
+    <path class="ink" d="M121 380h31l3 34h-12l-7-22-3 22h-12z"/>
+    <path class="line" stroke-width="4" d="M121 416h13m9 0h13"/>
+    <path class="mint" d="M119 383c-1-15 0-38 8-47 5-6 15-10 23-5 10 7 12 29 10 48-11 6-28 7-41 4z"/>
+    <path class="grey" d="M135 318h10l2 14c-2 5-10 6-14 2z"/>
+    <path class="grey" d="M128 299c4-9 22-8 26 0l2 9c0 9-5 16-13 17-9 0-14-6-15-15z"/>
+    <path class="ink" d="M127 314c-10-4-10-19-3-24 2-7 9-10 14-7 9-5 20 1 20 8 0 5-3 8-7 8-4 0-8-2-10-5l-4 8-6 2v9z"/>
+    <path class="line" d="M151 307h1m-5 10 4-1"/>
+    <path class="ink" d="M211 377h30l4 37h-13l-8-24-4 24h-12z"/>
+    <path class="line" stroke-width="4" d="M208 416h13m11 0h14"/>
+    <path class="teal" d="M208 379c-2-14 0-34 5-42 5-7 15-9 23-4 9 6 12 26 11 45-10 6-27 6-39 1z"/>
+    <path class="grey" d="M218 318h12l3 15c-4 5-10 5-15 1z"/>
+    <path class="grey" d="M211 300c7-7 21-4 24 4l-1 11c-2 8-7 12-14 11-8-1-13-8-13-15z"/>
+    <path class="ink" d="M212 305h-13c0-3 3-5 8-6 2-9 13-12 20-7 5 3 8 8 8 13z"/>
+    <path class="line" d="M213 312h1m0 7h4"/>
+    <path class="grey" d="M165 343h38v28h-38z"/>
+    <path class="mint" d="M180 343h9v13h-9z"/>
+    <path class="teal" d="M189 362h9v4h-9z"/>
+    <path class="mint" d="M142 344c4-3 8-2 11 2l10 14 12 4-1 8-18-2-16-16c-3-4-2-8 2-10z"/>
+    <path class="grey" d="m174 363 8 1c3 0 5 2 5 6l-13 1z"/>
+    <path class="teal" d="M220 340c4 3 4 7 1 11l-12 16-15 4-3-7 12-7 8-15c2-4 6-5 9-2z"/>
+    <path class="grey" d="m193 362-7 2c-3 1-4 4-3 7l12-1z"/>
+    <path class="grey" d="M267 398h14l-2 18h-10z"/>
+    <path class="teal" d="M274 401c-1-11-9-14-11-22 8 0 11 5 11 11 3-9 6-12 13-14-2 10-7 18-13 25z"/>
+  </g>
+</svg>

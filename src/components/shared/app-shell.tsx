@@ -18,12 +18,13 @@ import {
   type NavItem,
 } from "@/components/shared/nav-config";
 import { SidebarNav, isActiveNavPath } from "@/components/shared/sidebar-nav";
+import { Logo } from "@/components/shared/logo";
 import { NotificationBell } from "@/components/shared/notification-bell";
 import { UserMenu } from "@/components/shared/user-menu";
 import { SessionWatcher } from "@/components/shared/session-watcher";
 import { cn } from "@/lib/utils/cn";
 
-/** Brand tile + wordmark, shown in the sidebar and the mobile drawer. */
+/** Brand link shown in the sidebar and the mobile drawer. */
 function BrandBlock({
   onNavigate,
   className,
@@ -36,17 +37,11 @@ function BrandBlock({
       href="/dashboard"
       onClick={onNavigate}
       className={cn(
-        "flex h-14 shrink-0 items-center gap-2.5 border-b px-4",
+        "flex h-14 shrink-0 items-center border-b px-4",
         className,
       )}
     >
-      <span
-        aria-hidden
-        className="flex size-8 items-center justify-center rounded-lg bg-primary text-sm font-bold text-primary-foreground"
-      >
-        D
-      </span>
-      <span className="text-base font-semibold tracking-tight">Deliverix</span>
+      <Logo background="adaptive" />
     </Link>
   );
 }

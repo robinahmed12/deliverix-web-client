@@ -1,3 +1,5 @@
+import "server-only";
+
 export interface DemoAccount {
   role: string;
   email: string;

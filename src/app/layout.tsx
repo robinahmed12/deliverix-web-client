@@ -21,6 +21,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: { default: "Deliverix", template: "%s | Deliverix" },
   description: "Delivery Management System",
+  icons: { icon: { url: "/brand/deliverix-symbol.svg", type: "image/svg+xml", sizes: "any" } },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

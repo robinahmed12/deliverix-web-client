@@ -1,3 +1,5 @@
+import { Logo } from "./logo";
+
 /**
  * Split-screen shell shared by the email-linked auth/public pages:
  * brand + hero text panel on the left (desktop), form column on the right;
@@ -22,13 +24,8 @@ export function AuthShell({ children }: { children: React.ReactNode }) {
           }}
         />
 
-        <div className="relative z-10 flex items-center gap-3">
-          <span className="flex size-10 items-center justify-center rounded-xl bg-[#CFEAE0] text-xl font-black text-[#131B2B]">
-            D
-          </span>
-          <span className="text-lg font-semibold tracking-tight">
-            Deliverix
-          </span>
+        <div className="relative z-10 flex h-10 items-center">
+          <Logo background="dark" />
         </div>
 
         <div className="relative z-10 my-auto space-y-6">
@@ -79,13 +76,8 @@ export function AuthShell({ children }: { children: React.ReactNode }) {
       {/* Form column */}
       <div className="flex flex-col">
         {/* Compact brand header on small screens */}
-        <div className="flex items-center gap-2 px-6 pt-8 lg:hidden">
-          <span className="flex size-8 items-center justify-center rounded-lg bg-primary text-base font-black text-primary-foreground">
-            D
-          </span>
-          <span className="text-base font-semibold tracking-tight">
-            Deliverix
-          </span>
+        <div className="flex items-center px-6 pt-8 lg:hidden">
+          <Logo background="adaptive" />
         </div>
 
         <div className="flex flex-1 items-center justify-center px-4 py-10">

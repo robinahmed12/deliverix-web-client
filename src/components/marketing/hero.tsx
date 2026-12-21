@@ -1,52 +1,36 @@
-﻿import Image from "next/image";
+import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { Inter } from "next/font/google";
+import { ArrowDown, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { cn } from "@/lib/utils";
 
-/**
- * Landing hero (only section implemented).
- * Deliverix Teal & Midnight palette:
- * Mint Mist #CFEAE0 · Ocean Blue #5B91A3 · Slate Navy #2F4A63
- * Midnight #131B2B · White #FFFFFF
- *
- * The rider photograph is rendered at its native 1672x941 ratio with explicit
- * intrinsic dimensions (no `fill`, no `object-cover`), so the full frame is
- * always visible and never cropped at any breakpoint.
- */
+const inter = Inter({ subsets: ["latin"] });
+
 export function HeroSection() {
   return (
-    <section className="relative overflow-hidden border-b border-[#2F4A63]/10 bg-[#CFEAE0] text-[#131B2B]">
-      <div className="mx-auto grid w-full max-w-[1360px] grid-cols-1 items-center gap-12 px-6 py-16 sm:px-8 sm:py-20 lg:grid-cols-12 lg:gap-x-14 lg:px-10 lg:py-20 xl:gap-x-16 xl:py-24">
-        {/* Left: editorial copy */}
-        <div className="lg:col-span-5">
-          <p className="flex items-center gap-3 text-[12px] font-semibold uppercase tracking-[0.2em] text-[#2F4A63] sm:text-[13px]">
-            <span
-              aria-hidden
-              className="inline-block h-px w-8 shrink-0 bg-[#5B91A3]"
-            />
-            Delivery operations platform
-          </p>
-
-          <h1 className="mt-6 text-[2.5rem] font-semibold leading-[1.06] tracking-[-0.025em] text-[#131B2B] sm:text-5xl lg:text-[2.75rem] xl:text-[3.5rem]">
-            From dispatch to
-            <span className="block">doorstep,</span>
-            <span className="block text-[#2F4A63]">under control.</span>
+    <section
+      aria-labelledby="deliverix-hero-heading"
+      className={`${inter.className} bg-(--marketing-dark-teal) text-white`}
+    >
+      <div className="mx-auto grid max-w-[1440px] items-center gap-10 px-5 py-12 sm:gap-12 sm:px-10 sm:py-16 lg:grid-cols-[minmax(0,45fr)_minmax(0,55fr)] lg:gap-10 xl:gap-16 xl:px-16 xl:py-20">
+        <div>
+          <h1
+            id="deliverix-hero-heading"
+            className="text-[clamp(2.375rem,7vw,4.625rem)] leading-[1.02] font-bold tracking-[-0.055em] lg:text-[clamp(3rem,5.4vw,5rem)]"
+          >
+            Every delivery.{" "}
+            <span className="block">Under control.</span>
           </h1>
 
-          <p className="mt-6 max-w-lg text-base leading-7 text-[#131B2B]/75 sm:text-lg sm:leading-8">
-            Deliverix gives operations teams one clear workspace to manage
-            orders, dispatch drivers, and confirm every delivery with proof
-            — so nothing slips between handoffs.
+          <p className="mt-6 max-w-[25rem] text-base leading-relaxed text-[#B4C7CA] sm:text-lg">
+            Manage orders, dispatch drivers, and track deliveries in real time
+            — all from one connected platform.
           </p>
 
-          <div className="mt-9 flex flex-col gap-3.5 sm:flex-row sm:items-center sm:gap-4">
+          <div className="mt-8 flex flex-col gap-3 min-[380px]:flex-row sm:mt-9">
             <Button
               asChild
-              className={cn(
-                "h-12 rounded-md bg-[#2F4A63] px-7 text-[15px] font-semibold text-white shadow-none",
-                "hover:bg-[#131B2B] focus-visible:ring-[#5B91A3]/40"
-              )}
+              className="h-12 gap-2.5 rounded bg-[#26CFBB] px-5 font-semibold text-[#0F393B] hover:bg-[#B4C7CA] focus-visible:border-[#0F393B] focus-visible:ring-[#26CFBB]"
             >
               <Link href="/login">
                 Get Started
@@ -57,73 +41,26 @@ export function HeroSection() {
             <Button
               asChild
               variant="outline"
-              className={cn(
-                "h-12 rounded-md border-[#2F4A63]/25 bg-white/70 px-7 text-[15px] font-semibold text-[#131B2B] shadow-none",
-                "hover:border-[#2F4A63]/45 hover:bg-white hover:text-[#131B2B]"
-              )}
+              className="h-12 gap-2.5 rounded border-[#B4C7CA] bg-transparent px-5 font-semibold text-white hover:border-[#26CFBB] hover:bg-[#0D6366] hover:text-white focus-visible:border-[#0F393B] focus-visible:ring-[#26CFBB] dark:border-[#B4C7CA] dark:bg-transparent dark:hover:border-[#26CFBB] dark:hover:bg-[#0D6366]"
             >
-              <a href="mailto:hello@deliverix.com?subject=Book%20a%20Deliverix%20Demo">
-                Book a Demo
+              <a href="#features">
+                Explore Platform
+                <ArrowDown className="size-4" aria-hidden="true" />
               </a>
             </Button>
           </div>
-
-          <ul className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-3 border-t border-[#2F4A63]/15 pt-6 text-sm text-[#2F4A63]">
-            {["Real-time dispatch", "Proof of delivery", "Role-based access"].map(
-              (item) => (
-                <li key={item} className="flex items-center gap-2">
-                  <span
-                    aria-hidden
-                    className="inline-block size-1.5 rounded-full bg-[#5B91A3]"
-                  />
-                  {item}
-                </li>
-              )
-            )}
-          </ul>
         </div>
 
-        {/* Right: full, uncropped rider photograph */}
-        <div className="relative mx-auto w-full max-w-[760px] lg:col-span-7 lg:max-w-none">
-          {/* Offset Ocean Blue backplate for quiet editorial depth on desktop */}
-          <div
-            aria-hidden
-            className="pointer-events-none absolute -bottom-4 -right-4 hidden h-full w-full rounded-lg bg-[#5B91A3] lg:block"
+        <div className="relative aspect-[4/3] overflow-hidden rounded bg-[#0D6366] sm:aspect-[3/2] lg:aspect-[6/5]">
+          <Image
+            src="/rider/deliverix-courier-loading-van.webp"
+            alt="A courier handling a cardboard parcel at the back of a delivery van"
+            fill
+            loading="eager"
+            fetchPriority="high"
+            sizes="(min-width: 1440px) 687px, (min-width: 1280px) calc(55vw - 106px), (min-width: 1024px) calc(55vw - 66px), (min-width: 640px) calc(100vw - 80px), calc(100vw - 40px)"
+            className="object-cover object-[65%_center]"
           />
-
-          <figure className="relative overflow-hidden rounded-lg border border-[#2F4A63]/15 bg-white shadow-[0_1px_2px_rgba(19,27,43,0.06),0_28px_56px_-32px_rgba(19,27,43,0.4)]">
-            <div className="bg-white p-1.5">
-              <Image
-                src="/rider/deliverix-rider-teal.webp"
-                alt="Deliverix rider in a teal uniform holding a branded parcel beside a motorcycle, with a Deliverix delivery truck behind him"
-                width={1672}
-                height={941}
-                priority
-                sizes="(min-width: 1024px) 60vw, (min-width: 768px) 720px, 100vw"
-                className="block h-auto w-full rounded-[5px]"
-              />
-            </div>
-
-            <figcaption className="flex flex-wrap items-center justify-between gap-x-4 gap-y-3 border-t border-[#5B91A3]/20 bg-white px-5 py-4">
-              <div className="min-w-0">
-                <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-[#2F4A63]/65">
-                  The last mile, done right
-                </p>
-                <p className="mt-1 text-sm font-medium text-[#131B2B]">
-                  Professional handoff, confirmed on delivery
-                </p>
-              </div>
-              <div className="flex shrink-0 items-center gap-2 rounded-md border border-[#5B91A3]/25 bg-[#CFEAE0] px-3 py-1.5">
-                <span
-                  aria-hidden
-                  className="inline-block size-2 rounded-full bg-[#5B91A3]"
-                />
-                <span className="text-xs font-semibold tracking-wide text-[#131B2B]">
-                  Delivery confirmed
-                </span>
-              </div>
-            </figcaption>
-          </figure>
         </div>
       </div>
     </section>
